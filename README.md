@@ -4,7 +4,7 @@ Spider-Man: Shattered Dimensions for Xbox Series X and Series S in Dev Mode. 144
 
 You need your own copy of the game. Nothing from the game is included here.
 
-**[Download the latest version](https://github.com/kdot756/ShatteredRecomp/releases/latest)** and get `ShatteredRecomp-0.4.2.zip`.
+**[Download the latest version](https://github.com/kdot756/ShatteredRecomp/releases/latest)** and get `ShatteredRecomp-0.4.3.zip`.
 
 ## What you need
 
@@ -29,6 +29,8 @@ You need your own copy of the game. Nothing from the game is included here.
    the game right away.
 
 Keep the USB drive plugged in while you play, or choose "Copy game to this Xbox" once.
+Language in the menu has English, French, German, Spanish and Italian. French has its own voices, the others use the English ones.
+
 Graphics in the menu has brightness, colors, blur, glow, shadows and film grain.
 
 ## Problems
@@ -45,5 +47,5 @@ Not made or approved by Activision, Beenox, Marvel or Microsoft. No warranty. It
 Copyright (C) 2026 the Shattered Recomp authors. Free software under the GNU GPL, version 2 or later.
 Built with a changed ReXGlue SDK (based on Xenia) and with parts of EdgeOfTimeRecomp, XenosRecomp, plume, D3D12 Memory
 Allocator, LLVM and the DirectX Shader Compiler. Their licenses are in the licenses folder.
-The source is in ShatteredRecomp-0.4.2-source.zip, on the same download page. You don't need it to play, but pass it on if
+The source is in ShatteredRecomp-0.4.3-source.zip, on the same download page. You don't need it to play, but pass it on if
 you pass this on.
