@@ -4,7 +4,7 @@ Spider-Man: Shattered Dimensions for Xbox Series X and Series S in Dev Mode. 144
 
 You need your own copy of the game. Nothing from the game is included here.
 
-**[Download the latest version](https://github.com/kdot756/ShatteredRecomp/releases/latest)** and get `ShatteredRecomp-0.4.3.zip`.
+**[Download the latest version](https://github.com/kdot756/ShatteredRecomp/releases/latest)** and get `ShatteredRecomp-0.4.4.zip`.
 
 ## What you need
 
@@ -33,6 +33,15 @@ Language in the menu has English, French, German, Spanish and Italian. French ha
 
 Graphics in the menu has brightness, colors, blur, glow, shadows and film grain.
 
+## DLC
+
+New, and not tested with real DLC yet.
+
+Put your own DLC for the game on the USB drive, as copied from an Xbox 360: files without an extension, usually in
+`41560881 > 00000002`. Choose DLC in the menu, then Add DLC, and pick a file, or a folder to add all in it.
+The app copies it to the Xbox and gets it ready the next time you choose Play. If it doesn't show up in the game,
+send a photo of the Last run screen.
+
 ## Problems
 
 - The app can't find the game: default.xex must be directly in the game folder, and the drive must be NTFS.
@@ -47,5 +56,5 @@ Not made or approved by Activision, Beenox, Marvel or Microsoft. No warranty. It
 Copyright (C) 2026 the Shattered Recomp authors. Free software under the GNU GPL, version 2 or later.
 Built with a changed ReXGlue SDK (based on Xenia) and with parts of EdgeOfTimeRecomp, XenosRecomp, plume, D3D12 Memory
 Allocator, LLVM and the DirectX Shader Compiler. Their licenses are in the licenses folder.
-The source is in ShatteredRecomp-0.4.3-source.zip, on the same download page. You don't need it to play, but pass it on if
+The source is in ShatteredRecomp-0.4.4-source.zip, on the same download page. You don't need it to play, but pass it on if
 you pass this on.
